@@ -1,6 +1,6 @@
 import React, { useState, Suspense } from 'react'
 import { Canvas } from '@react-three/fiber'
-import Island from '../models/island'
+import Island from '../models/Island'
 import Loader from '../components/Loader'
 import CustomSky from '../models/Sky'
 import Bird from '../models/Bird'
